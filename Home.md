@@ -1,1 +1,1 @@
-Welcome to the Kinesis_Tutorials wiki!
+This is a set of hands-on lab tutorials on how to get started with the Amazon Kinesis data stream. 
